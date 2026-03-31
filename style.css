@@ -1,0 +1,68 @@
+body {
+	background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: 'Segoe UI', Arial, sans-serif;
+	margin: 0;
+}
+
+.login-container {
+	background: #fff;
+	padding: 2.5rem 2rem;
+	border-radius: 16px;
+	box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+	min-width: 320px;
+	max-width: 350px;
+	width: 100%;
+}
+
+.login-form h2 {
+	text-align: center;
+	margin-bottom: 1.5rem;
+	color: #333;
+}
+
+.input-group {
+	margin-bottom: 1.2rem;
+}
+
+.input-group label {
+	display: block;
+	margin-bottom: 0.4rem;
+	color: #555;
+	font-size: 1rem;
+}
+
+.input-group input {
+	width: 100%;
+	padding: 0.7rem;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	font-size: 1rem;
+	transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+	border-color: #66a6ff;
+	outline: none;
+}
+
+button[type="submit"] {
+	width: 100%;
+	padding: 0.8rem;
+	background: linear-gradient(90deg, #66a6ff 0%, #89f7fe 100%);
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	font-size: 1.1rem;
+	font-weight: bold;
+	cursor: pointer;
+	transition: background 0.2s;
+	margin-top: 0.5rem;
+}
+
+button[type="submit"]:hover {
+	background: linear-gradient(90deg, #89f7fe 0%, #66a6ff 100%);
+}
